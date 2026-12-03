@@ -15,11 +15,11 @@
   "overrides": {
     "@minecraft/server": "$@minecraft/server"
   },
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.25.1",
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.18.0"
+      "version": "12.25.1"
     }
   },
   "files": [
